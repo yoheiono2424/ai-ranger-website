@@ -56,6 +56,12 @@ const nextConfig = {
         destination: 'https://www.reharu.com/service',
         permanent: true,
       },
+      // 旧商品「5レンジャー（一律500万円）」のお知らせを削除（2026/12/17 代表OK）。記事URLはサービスページへ転送する。
+      {
+        source: '/news/2026-04-30',
+        destination: 'https://www.reharu.com/service',
+        permanent: true,
+      },
       {
         source: '/:path*',
         has: [
